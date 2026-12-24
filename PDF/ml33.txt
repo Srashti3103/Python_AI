@@ -1,0 +1,160 @@
+
+
+	SSE		MSE		RMSE
+
+	X	ya	yp	e=ya-yp		e^2
+
+	10 rows == 10 errors = 10 erros square ==sum === avg === root
+						  sse    mse      rmse
+
+	Linear Regression equation
+		y = bo+b1*x1  - -----simple
+		y = bo+b1*x1+b2*x2+....+bn*xn
+		y = wo+w1*x1+w2*x2 +....+wn*xn
+
+	SSC b1 w1 , all are slope
+	how to draw a linear line
+	line formed due to pred == coeff
+
+	goal : find the good coeff
+			|
+		good predictions
+			| 
+			good line
+			|
+			passes through ya
+			|
+			error become less
+
+		square === sum
+
+		mean  we are dividing by a value(avg)
+
+
+		error === square ==== sum === huge
+
+		ya = 40  yp = 50 sse=100/n
+			
+		(differ)^2    value   units
+
+		ya = 10 rs   yp=20 rs  e=-10rs  = 100rs^2
+		ya = 2km      yp =5km  e = -3km  = 9km^2
+
+		MSE	okay good not able to interpreed
+		RootMSE is only for interpretation
+						
+		MSE is our error = we want to decrease this error
+
+		x	ya	yp
+		x1	ya1	yp1 = bo+b1*x1
+		x2	ya2	yp2 = bo+b1*x2
+
+
+		y = bo+b1*x1
+
+
+		TV	NP 	SM	sales
+
+		sales = bo +b1*tv +b2*np +b3*sm 
+		y = bo +b1*x1 +b2*x2+b3*x3
+
+
+		generic equation
+		any input value if you sub the eqn should give
+	correct prediction = actual predtication
+	
+	x 	y 	y = bo+b1*x	Y = 1+2*X  ---> EK equation 
+	1	3	yp = bo+b1*1	y = 1+2*1
+	2	5	yp = bo+b1*2    y = 1+2*2 
+	3	7	yp = bo+b1*3
+	4	9	yp = bo+b1*4
+
+	maths 					phy
+
+	there is a minimum 			 slope =0
+	point
+
+		ceo  i have a wife	she is a lady
+
+	slope decrease means we are reaching minimum point.
+		Gradient descente
+		slope	decrease
+
+	find the good coeff in order to minmize the cost function.
+
+	starting starting coeff are very very random
+
+
+
+		x = 4 assuming it is mimimum point
+
+		==================================
+			at mimimum point is 0
+
+		======================================
+
+	y = x^2
+	y' = 2*x slope formula
+	y' = 2*4 = 8 is this to zero
+		
+	con : x=4 is not a minipoint 
+=============================================
+	xn = 4-?
+	xnew = 4 - previous slope
+	xnew = 4- 8 = -4
+
+============================================
+xnew = 4 -?
+xnew = 4- alpha * prevslope       alpha range [0 to 1]--->0.2
+
+xnew = 4-0.2*8 = 4-1.6 = 2.4
+
+====================================
+
+y1 = 2*x  2*2.4 = 4.8
+
+Xnew = xold - alpha * preslope
+	= 2.4 - 0.2 *4.8
+	= 2.4 -0.96 = 1.44
+
+================================
+
+
+case no1 : x=4 it is a minimum point ---no
+	at minimum point slope =0
+
+find the slope eq = 2*x
+i sub the x=4 value = 2*x = 2*4 =8 !=0
+======================================
+case no 2 : X<4
+	Xnew = 4- 8 = -4 huge jump control 
+	Xnew = xold - alpha * prevslope = 
+======================================
+
+till reach minimum poiunt the process will continue
+
+
+case1 ====min 5 ===slope1
+case2 =====min 3===slope2 8
+				4
+----
+
+
+----
+case 20    min ==slope
+	
+slope is poitive --- decrease the value  xold -alpha *slope
+
+slope is neagtive ----increse   xold +alpha*(-slope)
+
+
+
+
+
+
+
+
+		
+
+
+			        

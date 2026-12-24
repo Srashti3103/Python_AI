@@ -1,0 +1,123 @@
+Definition
+	Taking the past data
+	understand the patterns
+	new an arises try to give the answer
+
+
+	x	y
+	1	1
+	2	4
+	3	9
+	4	?
+
+	Machine Learing
+	Deep Learning
+	Natural Language Process (NLP)
+
+
+
+embeddings AI
+
+	embedding = representation of Numbers
+
+	AI Models
+		1. GPT --> Generated Pretrained transformers
+			king = [1,2,3,4,5]   1536
+		2. Gemini :768 len
+				
+			[8,9,2]  =3
+			[] = 768
+
+		3. Transformers : 384
+
+
+10 :    8421
+	1010 4times	
+
+
+
+		how AI model will understand King and Queen
+						|	|
+					     number   number
+				   embeddings	
+
+	embeddings vectors
+
+
+we can open in PDF or word and search it ??
+	document 236 pages
+			NUHS medical
+
+
+	give it to chat gpt sir
+	
+		bank client == office laptop  ppt  to gpt
+
+
+
+		AI DS ML DL :  30 lakhs
+
+		AI + cloud
+
+		FDE
+=========================================
+	ML : Linear Regression
+	     Logistic Regression
+	
+	DL : Neural network is building ( How model is developed)
+	
+	NLP : how my model is converting eng to numbers
+==========================================
+
+	Generation AI 
+		Different AI Models
+		Prompt Engineering
+		RAG
+		N8N custom frameworks
+		Agent
+		Agentic AI
+		Multi Agent Systems
+		Claude AI
+		Deploy Azure
+		Azure AI  foundary
+		AWS sage maker / AWS connect
+		
+===============================================
+
+AI will always create the jobs
+	AI Skill
+
+
+python 
+	Jupyter notebook	.ipynb( interactive python node book)
+	vscode			.py
+	notepad++		.py
+	PyCharm			.py
+	google colab		.py
+
+
+				GPU
+
+
+
+
+
+
+
+
+
+
+	
+
+		Attention all you need :(Transformers)
+		|
+		google
+		|
+		2017
+		|
+		OpenAI + Microsoft : GPT --->chatGPT --->2020
+
+
+
+
+

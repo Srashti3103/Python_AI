@@ -1,0 +1,273 @@
+
+
+1. What is Linear Regression?
+-----------------------------
+
+Linear regression is a SUPERVISED learning algorithm.
+- Supervised means the label (output Y) is available in the data.
+- The label is NUMERICAL (a continuous number like sales, price or marks),
+  so it is a REGRESSION problem, not a classification problem.
+
+It finds the best straight line that shows the relationship between the
+input X and the output Y, and then uses that line to predict Y for new X.
+
+Equation (simple linear regression, one input column):
+
+    Y = b0 + b1 * X
+
+    Y  = output (what we want to predict)
+    X  = input
+    b0 = intercept (bias)
+    b1 = slope (coefficient)
+
+Example: Sales = 20 + 30 * TV
+Interpretation (how you explain it to a client or businessman in normal
+language, not in developer language):
+- If you spend nothing on TV advertising, sales will still be 20.
+- For every 1 extra rupee spent on TV, sales go up by 30.
+So: "If X increases by 1 unit, Y increases by b1 units."
+
+
+2. What is Multiple Linear Regression?
+--------------------------------------
+When there is MORE THAN ONE input column, it is called multiple linear
+regression.
+
+    Y = b0 + b1*X1 + b2*X2 + b3*X3 + ... + bn*Xn
+
+Example (standard question):
+    Sales = b0 + b1*TV + b2*Newspaper + b3*SocialMedia
+
+- Each input column gets its own coefficient (b1, b2, b3 ...).
+- The rows (data) can change, but the coefficients we find are FIXED
+  and generic for the whole data. We find one general equation and then
+  substitute any new input values into it to get the prediction.
+
+
+3. What is the importance of b0 and b1?
+---------------------------------------
+
+- b0 (intercept / bias): LIFTS the line. It moves the line up or down.
+  It is the value of Y when X = 0.
+  Example: a biryani centre sells some biryani every day even with no
+  advertising. That base sale is b0.
+
+- b1 (slope / coefficient): ROTATES the line. It changes the direction
+  (angle) of the line. It tells how much Y changes when X increases by 1.
+  Example: when the biryani centre advertises, sales go up. How much they
+  go up per unit of advertising is b1.
+
+In short: b0 = lift, b1 = rotation (direction).
+
+
+4. How are you connecting the concepts with slope?
+--------------------------------------------------
+Everything is linked through the slope (b1):
+
+    b1 changes  ->  slope changes  ->  line changes  ->  predictions change
+
+The "mantra" from class:
+    Good b1  ->  good predictions  ->  good line
+    -> the good line passes through (close to) the actual points.
+
+The prediction line is formed by joining all the predicted values.
+If the line is close to the actual data points, the error (vertical
+distance between actual and predicted) is small, so the model is good.
+If it is far away, the error is large, so the model is bad.
+
+
+5. What is your main goal?
+--------------------------
+
+Main goal in linear regression:
+
+    Find the GOOD coefficients (b0 and b1) in order to MINIMIZE the
+    cost function (error).
+
+Good coefficients -> good line -> good predictions -> minimum error.
+
+Note: no model is 100% accurate. We don't expect a perfect model; we try
+to make the error as low as possible.
+
+
+6. Why are we squaring the errors?
+----------------------------------
+
+Error = Y actual - Y predicted
+
+For every observation we get one error. If we have 10 observations, we
+get 10 predictions and 10 errors. We want ONE single number for the total
+error, so we add them up.
+
+Problem: some errors are positive and some are negative, so when we add
+them they cancel each other and the total becomes ZERO (or close to zero),
+even if the model is bad.
+
+So we must convert the negative values into positive values. Two options:
+
+a) Mod (absolute value |error|)
+   - The graph of |x| is V-shaped and has a sharp corner at x = 0.
+   - Differentiation is NOT possible at that point (the slope is
+     undefined).
+   - We need differentiation later to find the minimum (gradient descent),
+     so we do not use mod.
+
+b) Square (error^2)  <- this is chosen
+   - It makes every error positive.
+   - The graph is a PARABOLA, which is smooth and differentiable
+     everywhere.
+   - It also gives more weight (penalty) to big errors.
+
+That is why we square the errors.
+
+
+7. What is the difference between SSE, MSE and RMSE?
+----------------------------------------------------
+Process: find each error -> square it -> add them up -> take the average
+-> take the root.
+
+SSE (Sum of Squared Errors)
+    SSE = Σ (Y actual - Y predicted)^2
+    Square each error and add them all up.
+    Problem: it depends on the number of rows. With 1000 rows the SSE
+    will be very big just because there is more data.
+
+MSE (Mean Squared Error)
+    MSE = (1/n) * Σ (Y actual - Y predicted)^2
+    The average of the SSE (divide by the number of observations n).
+    Problem: because we squared, the unit is also squared (for example,
+    kilometres become kilometre-square). So we cannot explain (interpret)
+    the value to the client.
+
+RMSE (Root Mean Squared Error)
+    RMSE = √[ (1/n) * Σ (Y actual - Y predicted)^2 ]
+    The square root of the MSE. It brings the error back to the ORIGINAL
+    unit (kilometres again), so it is easy to interpret and explain to
+    the client.
+
+Summary:
+    SSE  = total of the squared errors
+    MSE  = average of the squared errors
+    RMSE = root of the MSE (same unit as Y, so it can be interpreted)
+
+
+8. What is Cost Function J?
+---------------------------
+The cost function is the error function written in terms of the
+coefficients. It is the MSE written as a function of b0 and b1:
+
+    J(b0, b1) = (1/n) * Σ (Y actual - Y predicted)^2
+
+and since Y predicted = b0 + b1*X:
+
+    J(b0, b1) = (1/n) * Σ (Y actual - b0 - b1*X)^2
+
+- X and Y actual come from the data, so they are known.
+- Only b0 and b1 can change, so the cost J depends on b0 and b1.
+- When b0 and b1 change, the cost (error) changes.
+- Our goal is to find the b0 and b1 that give the MINIMUM value of J.
+
+
+9. Graphs of J
+--------------
+- J depends on the coefficients (b0, b1), and the errors are SQUARED,
+  so the graph of J looks like a PARABOLA (a U-shaped / bowl-shaped
+  curve).
+- With one coefficient (J vs b1) it is a 2-dimensional parabola.
+- With two coefficients (J vs b0 and b1) it is a 3-dimensional bowl.
+- With more coefficients it is multi-dimensional.
+
+We want the MINIMUM POINT of the graph (the bottom of the bowl), because
+that point gives the lowest error.
+
+At the minimum point the SLOPE = 0 (the curve is flat at the bottom).
+
+
+10. What is the approach to find the values (b0, b1)?
+-----------------------------------------------------
+The approach comes from mathematics (slope / differentiation):
+
+1. We want the minimum point of J.
+2. At the minimum point the slope of J = 0.
+3. Slope means differentiation, so we differentiate J with respect to
+   b0 and b1.
+4. There is no direct formula. It is an iterative (step-by-step)
+   process:
+   - Start with any RANDOM value of b0 and b1.
+   - Calculate the error (cost J).
+   - If the error is high, update b0 and b1 to reduce it.
+   - Repeat until the slope becomes 0 (or very close to 0), which means
+     we reached the minimum point.
+5. The method that does this updating is called GRADIENT DESCENT.
+
+
+11. What is Gradient Descent?
+-----------------------------
+
+Gradient descent is an optimization technique used to reach the MINIMUM
+point of the cost function by moving step by step in the downhill
+direction.
+
+Basic formula (one variable, from the class example y = x^2):
+
+    X new = X old - α * (slope at X old)
+
+Class example (the "junior" walking down the curve):
+- Take y = x^2 and start at a random point, X old = 4.
+- Slope = 2x = 8, which is not 0, so this is NOT the minimum point.
+- Positive slope -> we must go DOWN (decrease X).
+- If we subtract the full slope (4 - 8 = -4), the point jumps to the
+  other side of the curve and overshoots the minimum.
+- So we control the step size with alpha (α), the LEARNING RATE.
+  Example: α = 0.1 -> X new = 4 - 0.1*8 = 3.2.
+- Then repeat: find the slope at the new point, take another step, and
+  so on, slowly moving down until the slope becomes 0.
+
+Rules for alpha (α):
+- Range is between 0 and 1. Do not use exactly 0 (no movement) or
+  exactly 1 (too big a jump).
+- Too small -> very slow. Too big -> overshoots the minimum.
+- The right alpha is chosen by experiment.
+
+Why "minus" in the formula?
+- If the slope is positive, the minus sign decreases X (moves left).
+- If the slope is negative, the minus sign increases X (moves right).
+So it always moves towards the minimum automatically.
+
+
+12. What is the Gradient Descent formula to update b0 and b1?
+-------------------------------------------------------------
+Using J(b0, b1) = (1/n) * Σ (Y actual - Y predicted)^2:
+
+Update rules:
+
+    b0 new = b0 old - α * (∂J/∂b0)
+    b1 new = b1 old - α * (∂J/∂b1)
+
+Derivatives (slopes):
+
+    ∂J/∂b0 = -(2/n) * Σ (Y actual - Y predicted)
+
+    ∂J/∂b1 = -(2/n) * Σ X * (Y actual - Y predicted)
+
+where Y predicted = b0 + b1*X and α = learning rate.
+
+Steps:
+1. Start with random values of b0 and b1.
+2. Calculate Y predicted and the cost J.
+3. Calculate ∂J/∂b0 and ∂J/∂b1 (the slopes).
+4. Update b0 and b1 using the formulas above.
+5. Repeat steps 2 to 4 until the slopes become 0 (or very close),
+   meaning the cost is at its minimum.
+6. The final b0 and b1 are the good coefficients and give the best-fit
+   line.
+
+==========================================================
+Remember the mantra:
+Good b1 -> good predictions -> good line -> the line passes close to
+the actual points -> minimum cost.
+
+13. what is cosine similarity ?
+ans
+
+

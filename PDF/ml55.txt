@@ -1,0 +1,68 @@
+
+	regression ----Classification
+
+1. Logistic Regression
+
+		use case : i want to know, the persone can subscribe
+				my magazine based on age
+
+			Age(x)		subscription (y)
+			30		 Yes
+			25		 No
+			23		 Yes
+			37		  ?
+
+	Approach : 
+
+			y = b0+b1*X
+			======================
+			Subscription = b0+b1*Age
+			==========================
+			LHS : Subscription    Exp :English
+			RHS : b0+b1*Age       Exp : Number 
+
+			
+	Conclusion : So regression problems always give Numerical Values
+		     Can be any Range -inf to inf
+			But classification problems expected a class value 
+			based on probability.	
+
+	Level 2 
+			p(Subscription) = b0+b1*Age
+			LHS : p(Subscription)    Exp :Num      range 0 to 1
+			RHS : b0+b1*Age       	 Exp : Number  range -inf to inf
+			
+	Idea : we want to convert -inf to inf ====>0 to 1
+		   	
+			p(Subscription) = T(b0+b1*Age)
+			p(Subscription) = 0.7 ===yes
+			p(Subscription) = 0.2 ===no
+			
+	Maths So many functions
+
+		just scaling the values 900=====>1
+
+	1. CEO wants to go to movie : buy a ticket
+	2. CEO wants to go to movie with GF : buy two
+	3. CEO wants to go to movie with gf on the bike rain aagya
+	4. CEO wants to go to movie with gf on the bike rain aagya
+		tyre puncture
+	
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+	
+		

@@ -1,0 +1,183 @@
+
+
+
+		yesterday we have a taken transformer model.
+
+	Transformer model - LLM model in local is hectic tast
+                            memory
+
+	
+	1. Gemini api key- 2020 laptop
+
+	2. all-minilm -(2017-2018)
+		memory - 1990 computer
+		internet DLL SSL
+
+    ==============
+	docker
+======================= 
+
+		FDE
+
+
+	python numpy
+
+	model developmets
+
+		Machine Learning
+		Deep learning
+		NLP
+		openCV
+		GenAI Sessions
+============================================
+
+		king == number format 	how
+		king == 384		why
+					what
+
+	Supervised		Unsupervised
+
+	I want to develop one model
+
+	i need a past data train a brain
+
+	loan defaulter;
+
+	name 	age	education 	income    credit rating   LoanDefaulter
+
+	Ramesh  25	UG		1	good			NO
+	Suresh	30 	pg		2 	bad			yes
+	Mahesh 	45  	UG		50k	Avg			?
+
+
+	data 	input	output 	i know what to do
+
+		(N,A,E,I,CR)	(LD)
+
+		
+	Review			sentiment
+	movie is good		positive
+	movie is her		Negative
+	mv is not good		? 
+
+
+	icici share market prediction
+
+	
+	edu	exp	income
+	UG	2	50k
+	PG	2	75k
+	UG	10	2lakh
+	UG	8 	?
+
+		Supervised a data has both input and output data 
+
+		output == eng = Classification 
+				two classes : bi class
+				> class	    : multi class
+		       == num = Regression
+			
+	A kid has only 5 words
+	Happy India Mummy papa hungry
+
+	I am .......?
+
+	I want to go.....?
+
+	Unsupervised learning
+	
+				supervised input and Output
+	
+only data availabe, no  proper goal
+
+
+super market
+
+	
+	Name 	phn txtid 	amount
+	Ramesh	222	333	5000/-
+	sameer 333	222	5000/-	===Rich Customer
+	CEO    111	000	5/-	=== poor customer
+	
+
+
+
+
+	Shivansh ==== Nykaa manager === AI Engineer
+
+	goal; He wants to increase the sales
+	ideal ; he wants to give advertisements
+		medium
+		SM TV NP
+		sales
+
+		TV 	NP	SM	Sales
+		x1	x2	x3	y
+		200	300	400	5000
+		150	200	300	4000
+
+	AI or ML model he written one equation
+
+		sales is depending on TV NP SM
+		Sales = 1 * TV  + 1* NP  +  1* SM
+
+		5000 = 200 +  300+  400      5000
+
+shivansh ---->Tarun Developer
+		Sales = 1 * TV  + 1* NP  +  1* SM
+
+		5000 = 200 +  300+  400      5000
+
+		sales = w1*tv + w2*np +w3*sm
+		
+		5000 = w1*200 + w2* 300+ w3 *  400
+		4000 = w1*150 + w2* 200+ w3 *  300
+
+generic w1 w2 w3 = all the observations
+
+		Sales = w1 * TV  + w2* NP  +  w3* SM
+
+		y = w1*x1 + w2*x2 +w3 * x3
+
+
+owner shivansh
+
+		sales = 1000+ w1*0 + w2*0 +w3*0
+
+		sales =  wo+w1*tv +w2*np +w3 *sm
+
+		y = wo + w1*x1 + w2*x2 +w3 * x3----> linear regression 
+
+
+		math == phys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

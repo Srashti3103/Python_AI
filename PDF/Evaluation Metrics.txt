@@ -1,0 +1,216 @@
+
+
+
+	After develop the model we need to evaluate AI DL ML test it
+	
+	Evaluation Metrics
+
+		1. Regression
+			MSE RMSE RSE
+
+		2. Classfication 
+			Confusion matrix
+			accuracy
+			Sesitivity (TPR - True Positive Rate)
+			Specificity (TNR - True Negative Rate)
+			precision
+			recall
+			F1Score
+			ROC AUC curve
+
+		A data has two classes
+		Yes	No
+
+		
+	India PM is modi	yes yes no
+	
+	India cricketer is modi	No no   yes
+
+		actually yes  model predicted No  --->False Negative
+		actually yes  model predicted Yes ---> true Positive
+		actually No  model predicted Yes  ---> False positive
+		actually No  model predicted No  ----> True Negative
+		
+			
+		FP ---> actually no model predicated yes
+		FN ----> actually yes model predicated no
+
+
+		True = both are correct		A yes M yes
+		False = both are wrong		
+	
+		Model yes ===>postive
+		actually yes ===>TP   act yes model yes
+		Actually no  ===>FP   act no model yes
+
+		Model No===>Negative
+		actually yes ===>FN act yes model no
+		Actually no  ===>TN act no model no
+
+		FN = Second letter N ===model predicte NO
+		   =  First letter F = both are False = actually Yes
+	
+		actually yes model preducted NO = FN
+		actually No model preducted yes = FP
+		Yes Yes = TP
+===================================================================
+		Actual yes =3 model pred yes =3			
+		Actual no = 3 model pred no =3
+
+	Actual 	predicted
+	y	y		TP
+	y	y		TP
+	y	y		TP
+	n	n		TN
+	n	n		TN
+	n	n		TN
+
+
+	Actual 	predicted
+	y	y		TP
+	y	n		FN
+	y	y		TP
+	n	n		TN
+	n	y		FP
+	n	n		TN
+================================================
+
+		shivansh  --- dmart owner AI Engineer
+		goal : he want to develop one model
+			if any terroist come to DMART its should detect
+		
+			
+		100 members 99 memebers  not a terrorist
+			    1 member 	a terrorist
+
+		model developed
+
+		those who are not a Terrorist = model predicted as not a terrorist
+		those who is actually a Terrorist = model predicted as not a terrorist
+
+		accuracy   100   0   99   1  idontknow
+
+		
+		actually 	pred
+		NO		NO
+		NO		NO
+		NO		NO
+		...		NO
+		NO		NO
+		Yes 		NO
+
+		CEO ===99 %
+
+
+			class imbalance
+				rare case = bias
+
+				99:1    50 sha	50 sal
+
+					new
+					99 sha	1 boby
+================================================================
+		True Positive Rate TPR
+		 
+			Out ot total actual positive case(TP+FN) 100 == tp
+			how many model 	predicated correctly(TP) 20
+			formula ?
+
+			20/100    TP/ (TP+FN)
+
+		True Negative Rate TNR
+			
+				Out ot total actual negaitive case(TP+FN) 100
+			how many model 	predicated correctly(TP) 20
+			formula ?
+	
+			TN/(TN+FP)
+
+
+		how many actual terroris available = 1
+
+		how many actual not terroris available = 99
+
+		how many model predicated corrected not = nota ter = TN =99
+
+		how many model preducated wrongly -- actuall Ter = not a Terr = FN =1
+
+
+		TPR = TP/ (TP+FN)=99?
+			TP =0
+			Actaully yes model Yes --->TP
+			Actually yes model no ---> 0
+			
+			TP =?
+			Actaully yes model Yes
+			Actaully  a terro --->model predti   terrr ====NOOOO
+
+				TPR = TP/ (TP+FN)=0
+
+			before : accuracy =99%  cheating
+
+			after : acu--> 99   TPR =0 TNR =100%
+
+
+
+
+
+		TNR
+
+
+
+
+
+			
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+			
+		
+
+		
+
+
+
+
+
+	
+
+
+
+			
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		

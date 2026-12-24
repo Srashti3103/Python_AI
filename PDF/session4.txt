@@ -1,0 +1,85 @@
+jupyter notebook	.ipynb
+	|
+ananconda software
+	sub platforms
+		jupyter notebook
+		spider
+		vscode
+		pycharm
+
+
+vscode 	.py
+notepad++ .py
+
+============================
+
+download
+
+welcome page ====>Next
+
+Lic agreement ====> I agree
+
+installation type ===> just for me
+
+choose installation folder 
+	c:==> c:\ananconda3
+
+advance install ===>install
+
+green color pop up ===>wait till green color
+
+==============================================
+
+python
+	ML python
+	DL python
+	NLP python
+	GenAi python
+	rag
+aGE
+
+jupyter notebook
+
+	1. write the code
+	2. we can write documentation
+	3. we can create tables
+	4. we can create formula
+	5. we can add the images
+
+2 mode for write the code jupyter notebook
+		to write the code
+		to write the story : markdown
+
+
+
+kernal is you friend
+	demanding friend
+
+at a time he will do only work
+3 signal
+
+idle: give the some work white dot
+
+busy : i m busy give another work
+	i will not               black dot
+red dot:
+
+
+developer vscode
+		Github
+		azure service  you can opne
+		create
+
+
+
+		
+
+vs code : code -->app
+
+
+
+
+
+	
+
+

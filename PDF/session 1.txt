@@ -1,0 +1,228 @@
+		Rule 1: Very interactive session
+                Rile 2 : follow rule no 1
+
+	natural intelligence
+        artificial interlligence
+
+=======================
+First day understanding what you learn
+
+dont learn the tools
+learn the tech:
+
+
+
+	c cpp java python
+
+
+     tech you will by using these tools
+	emerging
+	1. AI
+	2. Quantum +AI
+	3. Cloud computing+AI
+	4. blockchain+AI
+	5. cyber security+AI
+	6. IOT+Ai
+	7. AR and VR+AI
+
+=========================
+machine
+       fast
+    2  2 = 4
+    3  3 = 9
+ 
+	Machine is learning
+
+	mom and kid story
+
+case 1:
+	mom watching a movie in a tv
+        kid : mom what is that
+	mom : TV
+        kid : why mom told it is TV
+	pattern :
+		Rectangle + size
+		picture +clarity
+		sound +high
+		color
+		objects
+case 2: mom went to mall theater
+	mom : beta what is that
+	kid : 100% TV
+	mom : no beta it is not tv
+		it is theater
+		Rectangle + size
+		picture +clarity
+		sound +high
+		color
+		objects
+		dark
+		so many ppl
+		ice pop
+	
+	qn	ans 	why(pattern)
+	1	1	1
+	2	2	2
+
+case 3: mom is watching movie in laptop
+	mom: beta what is that
+	kid
+=========================================
+	is taking the past data
+	understand the patterns(numbers)
+	when a new qn is coming it is
+	try to provide the answer
+	
+	artificial intelligence
+
+	brains = models = algorithms
+
+machine learning
+
+how many types of data
+
+structure and non structure
+
+name age income city output
+Rudra 21 33k jbp i want to mary
+
+non - struct
+text
+
+flower
+
+video /audio
+===============================
+Machine Learning = Tabular data
+Deep Learning = Image or video
+Natural Language Process(NLP) = text or audio
+
+===============================
+model is taking Past data.
+understand the patterns
+when a new qn is coming it is
+try to provide the answer
+
+x   	y
+1	1
+2	4
+3	9
+4	?
+=============================
+chatgpt : it is appl
+	GPT : model
+gemini
+
+OpenAI : GPT
+	Generative pretrained transformers
+	
+	ML + DL + NLP
+	
+	table image video audio text
+
+Generative AI
+	Text
+	Image
+	Video
+	audio
+
+some modes(branis) will only generate Text
+	Large Language Model(LLM)
+
+
+	in order to get the answer
+we need to ask: Prompting
+
+==========================================
+Prompt Engineering
+
+for example
+
+	tell about the Apple
+	tell about the Apple company
+	tell about apple company. assume that you are a CTO in apple company
+
+	tell about apple company. if you are the employee of compay. give one line answer
+
+==============================
+GPT:
+
+	python hadoop
+        anaconda
+
+sameer sir scratch
+
+definition
+	ML
+	DP
+	NLP
+	Generative AI Models
+		LLM
+		Prompt engineering
+		RAG
+		Agentic Ai
+	Claude ai
+=======================================
+	machine : Laptop
+	language : python
+=======================================
+RAG : Retrieval Augmented Generation
+	we will develop the intelligence
+	on the given data
+====================================
+
+	i will work on different use case
+		movie artist music screen
+		imagination
+
+tell about VK
+	newton third law
+
+temperature
+	gunshot answer
+	proper ans
+	talk so much
+
+	agentic ai
+
+	qn : tell about sameer sir
+		Generative Ai and llm
+	qn : tell about sameer sir family
+		RAG
+	qn : setup a meeting with sameer sir
+		agentic ai
+
+==================================
+	tell about icici bank share
+		data
+
+	tell about weather in france
+		data
+
+Make my trip
+	bro i want to go vacation france 3 days
+	1 lakh
+
+take all information
+
+	name
+	location
+	members
+	days
+	buget
+	|
+	flight agent: gobibo
+	:
+	hotel age :app
+	|
+	travel guide : 	app
+	
+
+connecting many tools  to a brain
+MCP :Modal context protocol
+
+multi agent system
+
+
+
+forward deployed engineer

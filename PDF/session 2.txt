@@ -1,0 +1,141 @@
+Human Natural intelligence
+Machine Artificial Intelligence
+
+we take the past data
+we understand the patterns
+when a new qn comes we will provide 
+the answer
+
+	qn			ans
+
+who is the PM of india ?	modi ji
+Modi belongs to which party?    BJP
+BJP established which country	? India  USA
+
+
+these patterns store in the form of numbers Maths
+
+
+King = [laptop,genz,queen]
+king = [queen,hunt,kingdom]
+
+
+Ramesh 	Suresh
+Laptop	Laptop
+mobile	mobile
+tv	tv
+camera	?
+
+
+how my brain is saying
+	Ramesh and suresh both are in the same way
+	(English  sensing)
+
+	machine prof
+	Ramesh is going same dires
+	suresh is also going same direction
+	the angle between 0 to 
+
+===============================================
+	qn	ans
+
+	VK is a ....... batsman
+
+	ans:
+		great
+		GOAT
+		Indian
+		RCB
+		Right handed batman
+
+
+	Kid
+
+		food water play school mobile
+
+	i want .........
+
+	why he will pick only phone
+		his brain is picking the word
+===========================================
+	i given a book 100 pages
+	i started reading
+
+will you read all 100 pages at a time
+my brain limited 100 pages at a time
+
+		
+chatgpt also will not take at a how
+10 10 10
+chunking
+
+from my brain i can not provide so many words at a time
+
+qn :
+	[tea coffee milk water juice]
+
+	i want to drink .......
+	we can 3
+	tea milk coffee
+
+	
+	one upon a time	.................
+======================================
+we are going to develop AI application
+we need to provide data
+
+
+case_id				100
+continent			asia		
+education_of_employee		ug
+has_job_experience		no
+
+requires_job_training		yea
+no_of_employees			100
+yr_of_estab			2020
+region_of_employment		NY
+	
+prevailing_wage		5000$
+unit_of_wage		monthy
+full_time_position	Full
+
+
+
+case_status	: REJECTED
+
+
+GPT :
+
+	Transformes 2017 Google
+			forget
+			OpenAI + Microsoft = chat gpt
+			
+OpenAI + Microsoft === GPT(chatgpt)
+			G: generative
+			p:Pre trained
+			t : tranformers
+
+google 		===	gemini
+XAI 		=== 	Grok
+Anthropic 	=== 	Claude
+MoonshotAI	=== 	Kimi
+Deepseek	=== 	Deepseek
+Alibaba		=== 	qwen
+meta		===	llama
+
+
+	Fractral analytics
+
+
+tell about yourself ? 3
+		name exp	education location
+
+who are you 3
+	name
+
+
+tell about Sameer sir ===ans
+tell about Sameer sir famile : no RAG
+
+setup a meeting with Sameer sir : pa  agent
+
